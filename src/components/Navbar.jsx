@@ -3,7 +3,7 @@ import About from './About';
 import Intro from './Intro';
 import Project from './Project';
 import Education from './Education';
-Function Navbar() {
+function Navbar() {
     return(
         <div>
         <nav>
