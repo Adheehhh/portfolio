@@ -1,317 +1,131 @@
 
-/* =====================================
-   CINEMATIC EDUCATION TIMELINE
-===================================== */
-
+/* Main education section */
 .education {
-    position: relative;
-    padding: 110px 8%;
-
-    background: #10131c;
-
-    font-family: 'Poppins', sans-serif;
-
-    color: #ffffff;
-    overflow: hidden;
-}
-
-/* Background Decoration */
-
-.education::before {
-    content: "LEARNING";
-
-    position: absolute;
-
-    top: 35px;
-    right: -25px;
-
-    font-size: 120px;
-    font-weight: 900;
-
-    letter-spacing: 8px;
-
-    color: rgba(214, 180, 106, 0.035);
-
-    pointer-events: none;
+    min-height: 90vh;
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    color: white;
+    padding: 70px 10%;
 }
 
 /* Heading */
-
-.education h2 {
-    position: relative;
-
-    max-width: 950px;
-    margin: 0 auto 15px;
-
-    text-align: left;
-
-    font-size: clamp(36px, 5vw, 55px);
-    font-weight: 800;
-
-    color: #ffffff;
+.education-heading {
+    text-align: center;
+    margin-bottom: 60px;
 }
 
-.education h2 span {
-    color: #d6b46a;
-
-    font-family: Georgia, serif;
-    font-style: italic;
-}
-
-/* Subtitle */
-
-.education .education-subtitle {
-    max-width: 950px;
-
-    margin: 0 auto 55px;
-
-    color: #9298a8;
-
-    font-size: 14px;
-    letter-spacing: 1px;
-}
-
-/* Timeline Container */
-
-.education-container {
-    position: relative;
-
-    max-width: 950px;
-    margin: auto;
-
-    display: flex;
-    flex-direction: column;
-
-    gap: 35px;
-
-    padding-left: 45px;
-}
-
-/* Timeline Line */
-
-.education-container::before {
-    content: "";
-
-    position: absolute;
-
-    left: 9px;
-    top: 10px;
-    bottom: 10px;
-
-    width: 2px;
-
-    background: linear-gradient(
-        to bottom,
-        #d6b46a,
-        rgba(214, 180, 106, 0.08)
-    );
-}
-
-/* Education Card */
-
-.education-card {
-    position: relative;
-
-    width: 100%;
-
-    padding: 30px 35px;
-
-    background: linear-gradient(
-        120deg,
-        #1b1d28,
-        #171923
-    );
-
-    border: 1px solid #34333c;
-
-    border-radius: 12px;
-
-    text-align: left;
-
-    transition: all 0.4s ease;
-}
-
-/* Timeline Dot */
-
-.education-card::before {
-    content: "";
-
-    position: absolute;
-
-    left: -43px;
-    top: 35px;
-
-    width: 13px;
-    height: 13px;
-
-    background: #d6b46a;
-
-    border: 4px solid #10131c;
-
-    border-radius: 50%;
-
-    box-shadow:
-        0 0 0 3px rgba(214, 180, 106, 0.25);
-}
-
-/* Card Hover */
-
-.education-card:hover {
-    transform: translateX(10px);
-
-    border-color: #d6b46a;
-
-    box-shadow:
-        0 15px 40px rgba(214, 180, 106, 0.08);
-}
-
-/* Year */
-
-.education-card .education-year {
-    display: inline-block;
-
-    color: #d6b46a;
-
-    font-size: 12px;
-    font-weight: 700;
-
+.education-heading h3 {
+    color: #38bdf8;
+    font-size: 15px;
     letter-spacing: 3px;
-
     margin-bottom: 15px;
 }
 
-/* Title */
+.education-heading h1 {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.education-heading h1 span {
+    color: #38bdf8;
+}
+
+.education-heading p {
+    color: #cbd5e1;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* Education cards container */
+.education-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* Individual cards */
+.education-card {
+    background: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 15px;
+    padding: 35px 25px;
+    text-align: center;
+    transition: 0.4s ease;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.education-card:hover {
+    transform: translateY(-10px);
+    border-color: #38bdf8;
+    box-shadow: 0 10px 30px rgba(56, 189, 248, 0.2);
+}
+
+/* Education icon */
+.education-icon {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+/* Card heading */
+.education-card h2 {
+    color: #38bdf8;
+    font-size: 23px;
+    margin-bottom: 15px;
+}
 
 .education-card h3 {
     color: #ffffff;
-
-    font-size: 24px;
-    font-weight: 700;
-
-    margin-bottom: 12px;
-}
-
-/* Description */
-
-.education-card p {
-    color: #a3a6b2;
-
-    font-size: 14px;
-    line-height: 1.8;
-
+    font-size: 17px;
     margin-bottom: 15px;
 }
 
-/* Institution Name */
-
-.education-card .institution {
-    display: block;
-
-    color: #d6b46a;
-
-    font-size: 13px;
-    font-weight: 600;
-
-    letter-spacing: 1px;
+/* Card paragraph */
+.education-card p {
+    color: #cbd5e1;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 25px;
 }
 
-/* Status Label */
-
+/* Status */
 .education-card span {
     display: inline-block;
-
-    margin-top: 18px;
-
-    padding: 7px 14px;
-
-    background: rgba(214, 180, 106, 0.10);
-
-    color: #d6b46a;
-
-    border: 1px solid rgba(214, 180, 106, 0.25);
-
-    border-radius: 4px;
-
-    font-size: 10px;
-    font-weight: 700;
-
-    letter-spacing: 2px;
+    background: rgba(56, 189, 248, 0.15);
+    color: #38bdf8;
+    border: 1px solid #38bdf8;
+    padding: 8px 18px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
 }
 
-/* Bottom Decoration */
-
-.education-footer {
-    max-width: 950px;
-
-    margin: 55px auto 0;
-
-    padding-top: 20px;
-
-    border-top: 1px solid #34333c;
-
-    color: #d6b46a;
-
-    font-size: 11px;
-
-    letter-spacing: 3px;
-}
-
-/* Tablet */
-
-@media (max-width: 768px) {
-
-    .education {
-        padding: 80px 6%;
-    }
+/* Responsive design */
+@media (max-width: 900px) {
 
     .education-container {
-        gap: 25px;
+        grid-template-columns: repeat(2, 1fr);
     }
 
 }
-
-/* Mobile */
 
 @media (max-width: 600px) {
 
     .education {
-        padding: 65px 20px;
+        padding: 45px 20px;
     }
 
-    .education h2 {
+    .education-heading h1 {
         font-size: 36px;
     }
 
     .education-container {
-        padding-left: 32px;
-    }
-
-    .education-container::before {
-        left: 7px;
+        grid-template-columns: 1fr;
+        gap: 25px;
     }
 
     .education-card {
-        padding: 24px 20px;
-    }
-
-    .education-card::before {
-        left: -32px;
-    }
-
-    .education-card h3 {
-        font-size: 20px;
-    }
-
-    .education-card p {
-        font-size: 13px;
-    }
-
-    .education::before {
-        font-size: 65px;
-    }
-
-    .education-card:hover {
-        transform: translateX(4px);
+        padding: 30px 20px;
     }
 
 }

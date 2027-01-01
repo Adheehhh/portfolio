@@ -1,23 +1,67 @@
+
 import "./Project.css";
 
 function Project() {
     return (
         <section className="project">
-            <h2>My Projects</h2>
 
-            <div className="project-card">
-                <h3>Personal Portfolio</h3>
+            <div className="project-heading">
+
+                <h3>MY WORK</h3>
+
+                <h1>My <span>Projects</span></h1>
 
                 <p>
-                    I created a personal portfolio website using ReactJS to showcase my profile,
-                    Education,Technical skills,and Interest.
-                    This project help me Present my information in a Professional way and give other
-                    an overview of my learning journey and abilities.Through this project,i gained practical Knowledge of
-                    ReactJS and improved my web development skills.
+                    Here are some of the projects I have
+                    worked on during my learning journey.
                 </p>
 
-                <span>ReactJS</span>
             </div>
+
+            <div className="project-container">
+
+                <div className="project-card">
+
+                    <div className="project-icon">
+                        💻
+                    </div>
+
+                    <h2>Personal Portfolio Website</h2>
+
+                    <p>
+                        I developed a personal portfolio website
+                        using ReactJS to showcase my profile,
+                        educational background, technical skills,
+                        interests, and projects.
+
+                        The main purpose of this website is to
+                        present my information in a professional
+                        way and provide an overview of my
+                        learning journey and abilities.
+
+                        Through this project, I gained practical
+                        experience in ReactJS, component-based
+                        development, CSS styling, and responsive
+                        web design.
+                    </p>
+
+                    <h3>Technologies Used</h3>
+
+                    <div className="project-skills">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                        <span>ReactJS</span>
+                    </div>
+
+                    <div className="project-status">
+                        <span>Completed Project</span>
+                    </div>
+
+                </div>
+
+            </div>
+
         </section>
     );
 }

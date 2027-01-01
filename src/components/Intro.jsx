@@ -1,25 +1,50 @@
+
 import "./Intro.css";
+import { Link } from "react-router-dom";
 
 function Intro() {
     return (
         <section className="intro">
-            <h1>Hello, I am Adithya</h1>
-            <h2>BCA Student</h2>
 
-            <p>
-                Welcome to my portfolio.
-                <br />
-                I am Adithya, a second-year BCA student at YIMS,palakkad.
-                I'm passionate about technology,creatibity,and learning new things.
-                I enjoy exploring web development and builiding my knowledge in the IT field.
-                This Portfolio showcase my educational journey,skills,interests and projects.
-            </p>
+            <div className="intro-content">
 
-            <img src="/image/adithya.jpg" alt="Adithya" />
+                <h3>WELCOME TO MY PORTFOLIO</h3>
 
-            <br />
+                <h1>
+                    Hi, I'm <span>Adithya</span>
+                </h1>
 
-            <button>Contact Me</button>
+                <h2>BCA Student | Aspiring Web Developer</h2>
+
+                <p>
+                    I am Adithya, a second-year Bachelor of Computer
+                    Applications (BCA) student at YIMS, Palakkad.
+
+                    I am passionate about technology, creativity,
+                    and exploring new ideas. I enjoy learning web
+                    development, improving my programming skills,
+                    and creating innovative digital experiences.
+
+                    This portfolio showcases my educational journey,
+                    technical skills, interests, and projects.
+                </p>
+
+                <div className="intro-buttons">
+                    <Link to="/about" className="about-btn">
+                        About Me
+                    </Link>
+
+                    <Link to="/contact" className="contact-btn">
+                        Contact Me
+                    </Link>
+                </div>
+
+            </div>
+
+            <div className="intro-image">
+                <img src="/image/adithya.jpg" alt="Adithya" />
+            </div>
+
         </section>
     );
 }
