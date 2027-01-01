@@ -8,10 +8,10 @@ function Navbar() {
             <nav>
                 <Link to="/">Intro</Link>
                 <Link to="/about">About</Link>
-                <Link to="/contact">Contact</Link>
+                <Link to="/eduction">Eduaction</Link>
+                <Link to="/skills">Skills</Link>
                 <Link to="/project">Project</Link>
-                <Link to="/education">Education</Link>
-                <Link to="/skill">Skill</Link>
+                <Link to="/contact">Contact</Link>
             </nav>
         </div>
     );
