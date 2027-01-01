@@ -29,17 +29,17 @@ function Contact() {
 
                     <div className="info-item">
                         <h3>Email</h3>
-                        <p>[Your email address]</p>
+                        <p>adithyam262@gmail.com</p>
                     </div>
 
                     <div className="info-item">
                         <h3>Phone</h3>
-                        <p>[Your phone number]</p>
+                        <p>8606533235</p>
                     </div>
 
                     <div className="info-item">
                         <h3>Location</h3>
-                        <p>[Your location]</p>
+                        <p>Kerala, India</p>
                     </div>
 
                 </div>
